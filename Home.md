@@ -5,5 +5,5 @@ features:
 * create projects
 
 Sending first request
-[[images/1.png]]
+![](https://github.com/onetesthub/mkto/blob/master/public/media/samples%20photos/1.png)
 
